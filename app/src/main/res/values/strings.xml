@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Borrow Back</string>
+
+    <!-- Screen titles -->
+    <string name="title_on_loan">On Loan</string>
+    <string name="title_add_loan">Add Loan</string>
+    <string name="title_returned_items">Returned Items</string>
+
+    <!-- Labels for the loan entry form -->
+    <string name="label_item_name">Item Name</string>
+    <string name="label_borrower_name">Borrower Name</string>
+    <string name="date_saved_note">Date is saved automatically.</string>
+
+    <!-- Button labels -->
+    <string name="button_add_loan">Add Loan</string>
+    <string name="button_returned_items">Returned Items</string>
+    <string name="button_mark_returned">Mark Returned</string>
+    <string name="button_save_loan">Save Loan</string>
+    <string name="button_cancel">Cancel</string>
+    <string name="button_back_on_loan">Back to On Loan</string>
+
+    <!-- Sample details used to build the screen layouts -->
+    <string name="sample_item">Socket Set</string>
+    <string name="sample_borrower">Alex</string>
+    <string name="sample_borrower_label">Borrower: Alex</string>
+    <string name="sample_date">Date Logged: 11/23/2026</string>
+    <string name="status_returned">Status: Returned</string>
+</resources>
